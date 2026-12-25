@@ -1,0 +1,24 @@
+
+*{
+	font-size:40px;
+	text-align:center;
+	font-family:Cambria;
+}
+body{
+		background-color:azure;
+}
+.nav{
+		background-color:black;
+}
+.nav a{
+		color:white;
+		text-decoration:none;
+		margin:5%;
+}
+textarea{
+			resize:none;
+}
+table{
+		width:80%;
+		margin:auto;
+}
