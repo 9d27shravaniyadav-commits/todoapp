@@ -30,8 +30,9 @@
 				try
 				{
 					DriverManager.registerDriver(new com.mysql.cj.jdbc.Driver());
-					String url = "jdbc:mysql://localhost:3306/todo251226";
-					Connection con = DriverManager.getConnection(url, "root", "abc123");
+					String url = "jdbc:mysql://sql12.freesqldatabase.com:3306/sql12843067";
+
+					Connection con = DriverManager.getConnection(url, "sql12843067", "udIdrUimWv");
 					String sql = "insert into todo(task) values(?)";
 
 					PreparedStatement pst = con.prepareStatement(sql);
